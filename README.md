@@ -1,4 +1,4 @@
-# health-app
+# Health-App
 
 A small Flask app used to practise Docker and CI/CD. Practice code only.
 
